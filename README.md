@@ -8,7 +8,7 @@ The objective is to analyze sales revenue, evaluate growth trends, support data-
 
 ## 🎯 Key Objectives
 
-* Analyze sales revenue performance** across time periods and regions
+* Analyze sales revenue performance across time periods and regions
 * Compare Actual vs Forecast
 * Identify growth trends and KPIs
 * Provide actionable insights for management decision-making
@@ -62,4 +62,4 @@ The objective is to analyze sales revenue, evaluate growth trends, support data-
 ## 👤 Author
 
 Nabaditya Bose
-FP&A | Financial Analysis | Power BI & Excel
+
